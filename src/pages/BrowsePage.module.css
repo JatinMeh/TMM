@@ -1,0 +1,75 @@
+.page {
+  padding-bottom: 4rem;
+}
+
+.header {
+  padding: 2.5rem 0 0;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.pageTitle {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  color: var(--text);
+  flex-shrink: 0;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.tab {
+  background: var(--c3);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.45rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  transition: all var(--transition);
+}
+
+.tab:hover {
+  background: var(--c4);
+  color: var(--text);
+}
+
+.tabActive {
+  background: var(--acc) !important;
+  color: #000 !important;
+  border-color: var(--acc) !important;
+}
+
+.loadMore {
+  display: flex;
+  justify-content: center;
+  padding: 2.5rem 0 1rem;
+}
+
+.loadMoreBtn {
+  background: var(--c3);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.75rem 2.5rem;
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all var(--transition);
+}
+
+.loadMoreBtn:hover {
+  background: var(--acc);
+  color: #000;
+  border-color: var(--acc);
+}

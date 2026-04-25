@@ -1,0 +1,50 @@
+/* ── Reset & Base ── */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --c1: #0a0a0f;
+  --c2: #111118;
+  --c3: #1a1a24;
+  --c4: #252533;
+  --c5: #32324a;
+  --acc: #e8b84b;
+  --acc2: #f5d276;
+  --acc-dim: rgba(232,184,75,0.15);
+  --text: #f0eee8;
+  --text-muted: #888896;
+  --text-dim: rgba(240,238,232,0.6);
+  --border: rgba(255,255,255,0.07);
+  --font-display: 'Bebas Neue', cursive;
+  --font-body: 'DM Sans', sans-serif;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --transition: 0.22s ease;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--c1);
+  color: var(--text);
+  font-family: var(--font-body);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: var(--font-body); cursor: pointer; }
+img { display: block; }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--c2); }
+::-webkit-scrollbar-thumb { background: var(--c4); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--c5); }
+
+/* ── Utility ── */
+.container { max-width: 1400px; margin: 0 auto; padding: 0 2rem; }
+
+@media (max-width: 768px) {
+  .container { padding: 0 1rem; }
+}
