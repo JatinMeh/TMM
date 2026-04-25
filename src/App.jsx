@@ -49,9 +49,9 @@ export default function App() {
             />
           }
         />
-        <Route path="/movies" element={<Movies genreMap={genreMap} onPlay={openPlayer} />} />
-        <Route path="/tv" element={<TvShows genreMap={genreMap} onPlay={openPlayer} />} />
-        <Route path="/anime" element={<Anime onPlay={openPlayer} />} />
+        <Route path="/movies" element={<Movies genreMap={genreMap} onPlay={openPlayer} searchQuery={searchQuery}/>} />
+        <Route path="/tv" element={<TvShows genreMap={genreMap} onPlay={openPlayer} searchQuery={searchQuery}/>} />
+        <Route path="/anime" element={<Anime onPlay={openPlayer} searchQuery={searchQuery}/>} />
       </Routes>
 
       <Footer />
